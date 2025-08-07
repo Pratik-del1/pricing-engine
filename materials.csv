@@ -1,0 +1,101 @@
+material_name,description,unit_price,unit,region,vendor,vat_rate,quality_score,updated_at,source
+Material 0 - Tile,"46x42cm glossy finish, indoor use",22.38,€/m²,Occitanie,Leroy Merlin,10%,1,2025-07-14T14:30:00,https://example.com/product/0
+Material 1 - Cement,"39x42cm glossy finish, indoor use",20.3,€/kg,Occitanie,Brico Dépôt,20%,1,2025-05-12T14:30:00,https://example.com/product/1
+Material 2 - Cement,"53x45cm glossy finish, indoor use",37.55,€/m²,Île-de-France,Castorama,10%,5,2025-08-02T14:30:00,https://example.com/product/2
+Material 3 - Glue,"42x33cm glossy finish, indoor use",6.76,€/m²,PACA,Castorama,10%,4,2025-07-12T14:30:00,https://example.com/product/3
+Material 4 - Paint,"31x54cm matte finish, indoor use",33.52,€/liter,Grand Est,Leroy Merlin,10%,1,2025-06-26T14:30:00,https://example.com/product/4
+Material 5 - Cement,"49x52cm glossy finish, indoor use",59.19,€/m²,Île-de-France,Castorama,10%,5,2025-07-25T14:30:00,https://example.com/product/5
+Material 6 - Paint,"49x52cm glossy finish, indoor use",35.17,€/liter,Île-de-France,Brico Dépôt,10%,5,2025-06-30T14:30:00,https://example.com/product/6
+Material 7 - Cement,"56x42cm matte finish, indoor use",39.56,€/kg,Île-de-France,Leroy Merlin,20%,3,2025-06-20T14:30:00,https://example.com/product/7
+Material 8 - Cement,"50x40cm glossy finish, indoor use",41.62,€/kg,Occitanie,Point.P,10%,2,2025-05-15T14:30:00,https://example.com/product/8
+Material 9 - Glue,"38x33cm matte finish, indoor use",5.13,€/kg,Île-de-France,Leroy Merlin,10%,1,2025-07-03T14:30:00,https://example.com/product/9
+Material 10 - Paint,"58x42cm matte finish, indoor use",30.07,€/kg,Occitanie,Brico Dépôt,10%,3,2025-06-02T14:30:00,https://example.com/product/10
+Material 11 - Paint,"37x42cm glossy finish, indoor use",41.17,€/m²,PACA,Leroy Merlin,20%,4,2025-05-21T14:30:00,https://example.com/product/11
+Material 12 - Tile,"42x47cm glossy finish, indoor use",49.87,€/kg,Occitanie,Leroy Merlin,10%,3,2025-06-30T14:30:00,https://example.com/product/12
+Material 13 - Paint,"45x60cm matte finish, indoor use",41.09,€/kg,Île-de-France,Castorama,20%,1,2025-05-18T14:30:00,https://example.com/product/13
+Material 14 - Tile,"55x48cm glossy finish, indoor use",34.69,€/m²,Île-de-France,Leroy Merlin,20%,1,2025-07-06T14:30:00,https://example.com/product/14
+Material 15 - Paint,"53x43cm glossy finish, indoor use",18.19,€/m²,Occitanie,Brico Dépôt,20%,3,2025-05-15T14:30:00,https://example.com/product/15
+Material 16 - Cement,"43x50cm glossy finish, indoor use",58.58,€/kg,Île-de-France,Brico Dépôt,20%,3,2025-05-24T14:30:00,https://example.com/product/16
+Material 17 - Cement,"51x51cm glossy finish, indoor use",15.68,€/kg,Grand Est,Leroy Merlin,20%,3,2025-07-24T14:30:00,https://example.com/product/17
+Material 18 - Tile,"41x40cm matte finish, indoor use",48.84,€/kg,Grand Est,Castorama,20%,5,2025-07-18T14:30:00,https://example.com/product/18
+Material 19 - Paint,"38x31cm matte finish, indoor use",32.08,€/m²,PACA,Castorama,10%,4,2025-07-10T14:30:00,https://example.com/product/19
+Material 20 - Glue,"37x60cm matte finish, indoor use",41.2,€/kg,PACA,Point.P,20%,2,2025-05-17T14:30:00,https://example.com/product/20
+Material 21 - Paint,"55x46cm matte finish, indoor use",13.58,€/kg,Grand Est,Brico Dépôt,10%,2,2025-06-13T14:30:00,https://example.com/product/21
+Material 22 - Paint,"45x48cm matte finish, indoor use",45.18,€/kg,PACA,Point.P,10%,3,2025-07-29T14:30:00,https://example.com/product/22
+Material 23 - Tile,"60x59cm glossy finish, indoor use",9.07,€/m²,PACA,Castorama,10%,3,2025-06-09T14:30:00,https://example.com/product/23
+Material 24 - Paint,"43x31cm matte finish, indoor use",54.5,€/kg,Île-de-France,Point.P,10%,2,2025-05-24T14:30:00,https://example.com/product/24
+Material 25 - Paint,"60x39cm glossy finish, indoor use",58.05,€/m²,PACA,Brico Dépôt,10%,5,2025-06-15T14:30:00,https://example.com/product/25
+Material 26 - Glue,"36x58cm glossy finish, indoor use",17.5,€/kg,PACA,Leroy Merlin,20%,2,2025-06-09T14:30:00,https://example.com/product/26
+Material 27 - Tile,"42x44cm glossy finish, indoor use",47.91,€/m²,Grand Est,Leroy Merlin,10%,5,2025-07-20T14:30:00,https://example.com/product/27
+Material 28 - Glue,"43x47cm glossy finish, indoor use",24.83,€/m²,PACA,Point.P,20%,1,2025-07-26T14:30:00,https://example.com/product/28
+Material 29 - Glue,"34x35cm matte finish, indoor use",11.75,€/m²,PACA,Brico Dépôt,10%,3,2025-07-24T14:30:00,https://example.com/product/29
+Material 30 - Cement,"32x41cm matte finish, indoor use",19.15,€/m²,Occitanie,Castorama,20%,5,2025-05-18T14:30:00,https://example.com/product/30
+Material 31 - Cement,"43x43cm glossy finish, indoor use",58.5,€/m²,Grand Est,Castorama,20%,5,2025-06-22T14:30:00,https://example.com/product/31
+Material 32 - Glue,"35x49cm matte finish, indoor use",24.65,€/liter,Occitanie,Brico Dépôt,20%,3,2025-06-18T14:30:00,https://example.com/product/32
+Material 33 - Glue,"49x57cm matte finish, indoor use",58.73,€/m²,Occitanie,Leroy Merlin,20%,3,2025-07-14T14:30:00,https://example.com/product/33
+Material 34 - Tile,"49x57cm glossy finish, indoor use",46.34,€/kg,Occitanie,Brico Dépôt,20%,5,2025-05-29T14:30:00,https://example.com/product/34
+Material 35 - Paint,"58x37cm glossy finish, indoor use",6.75,€/liter,Île-de-France,Point.P,20%,5,2025-07-15T14:30:00,https://example.com/product/35
+Material 36 - Paint,"31x59cm glossy finish, indoor use",21.81,€/m²,Grand Est,Leroy Merlin,20%,4,2025-05-17T14:30:00,https://example.com/product/36
+Material 37 - Tile,"32x45cm matte finish, indoor use",22.43,€/m²,PACA,Point.P,20%,5,2025-07-25T14:30:00,https://example.com/product/37
+Material 38 - Paint,"36x54cm matte finish, indoor use",22.48,€/liter,Île-de-France,Castorama,20%,3,2025-06-09T14:30:00,https://example.com/product/38
+Material 39 - Glue,"50x55cm matte finish, indoor use",28.76,€/kg,Île-de-France,Leroy Merlin,20%,2,2025-06-26T14:30:00,https://example.com/product/39
+Material 40 - Paint,"34x44cm matte finish, indoor use",25.77,€/m²,Île-de-France,Brico Dépôt,10%,2,2025-06-02T14:30:00,https://example.com/product/40
+Material 41 - Cement,"30x43cm glossy finish, indoor use",51.48,€/kg,Île-de-France,Castorama,20%,2,2025-05-31T14:30:00,https://example.com/product/41
+Material 42 - Paint,"44x35cm glossy finish, indoor use",29.54,€/liter,PACA,Leroy Merlin,10%,5,2025-08-02T14:30:00,https://example.com/product/42
+Material 43 - Glue,"48x55cm glossy finish, indoor use",7.83,€/m²,Occitanie,Brico Dépôt,10%,1,2025-05-11T14:30:00,https://example.com/product/43
+Material 44 - Paint,"51x38cm matte finish, indoor use",21.81,€/m²,PACA,Point.P,10%,3,2025-07-02T14:30:00,https://example.com/product/44
+Material 45 - Paint,"57x50cm matte finish, indoor use",14.8,€/liter,Grand Est,Point.P,10%,5,2025-06-13T14:30:00,https://example.com/product/45
+Material 46 - Tile,"43x41cm matte finish, indoor use",36.68,€/m²,Occitanie,Leroy Merlin,10%,2,2025-05-29T14:30:00,https://example.com/product/46
+Material 47 - Paint,"55x50cm glossy finish, indoor use",57.18,€/kg,Occitanie,Leroy Merlin,10%,2,2025-06-03T14:30:00,https://example.com/product/47
+Material 48 - Tile,"35x47cm glossy finish, indoor use",54.25,€/liter,PACA,Point.P,20%,1,2025-06-05T14:30:00,https://example.com/product/48
+Material 49 - Paint,"42x35cm glossy finish, indoor use",54.46,€/kg,Grand Est,Point.P,20%,1,2025-07-08T14:30:00,https://example.com/product/49
+Material 50 - Paint,"53x45cm matte finish, indoor use",31.04,€/m²,Grand Est,Leroy Merlin,20%,4,2025-06-14T14:30:00,https://example.com/product/50
+Material 51 - Paint,"42x58cm matte finish, indoor use",21.55,€/m²,Grand Est,Point.P,20%,1,2025-07-03T14:30:00,https://example.com/product/51
+Material 52 - Cement,"58x36cm matte finish, indoor use",14.69,€/liter,Occitanie,Brico Dépôt,20%,2,2025-05-15T14:30:00,https://example.com/product/52
+Material 53 - Paint,"53x54cm matte finish, indoor use",52.13,€/kg,Île-de-France,Point.P,20%,4,2025-07-22T14:30:00,https://example.com/product/53
+Material 54 - Glue,"35x34cm glossy finish, indoor use",7.83,€/m²,Île-de-France,Castorama,10%,2,2025-07-29T14:30:00,https://example.com/product/54
+Material 55 - Tile,"59x41cm glossy finish, indoor use",36.74,€/liter,Île-de-France,Castorama,20%,5,2025-06-15T14:30:00,https://example.com/product/55
+Material 56 - Paint,"57x36cm glossy finish, indoor use",9.73,€/kg,PACA,Brico Dépôt,10%,1,2025-06-04T14:30:00,https://example.com/product/56
+Material 57 - Glue,"33x36cm matte finish, indoor use",37.76,€/kg,Île-de-France,Brico Dépôt,10%,1,2025-06-29T14:30:00,https://example.com/product/57
+Material 58 - Tile,"46x56cm matte finish, indoor use",45.0,€/liter,Occitanie,Leroy Merlin,20%,5,2025-06-14T14:30:00,https://example.com/product/58
+Material 59 - Glue,"51x50cm matte finish, indoor use",44.02,€/kg,PACA,Point.P,20%,3,2025-07-10T14:30:00,https://example.com/product/59
+Material 60 - Paint,"47x58cm glossy finish, indoor use",59.68,€/kg,Grand Est,Castorama,10%,1,2025-06-19T14:30:00,https://example.com/product/60
+Material 61 - Paint,"48x37cm glossy finish, indoor use",46.49,€/kg,Île-de-France,Leroy Merlin,20%,2,2025-05-24T14:30:00,https://example.com/product/61
+Material 62 - Tile,"47x41cm matte finish, indoor use",58.07,€/liter,Occitanie,Brico Dépôt,10%,2,2025-06-18T14:30:00,https://example.com/product/62
+Material 63 - Glue,"40x36cm glossy finish, indoor use",44.54,€/m²,PACA,Point.P,20%,1,2025-06-12T14:30:00,https://example.com/product/63
+Material 64 - Tile,"49x50cm matte finish, indoor use",20.88,€/m²,Île-de-France,Leroy Merlin,20%,1,2025-06-18T14:30:00,https://example.com/product/64
+Material 65 - Cement,"39x44cm glossy finish, indoor use",38.67,€/m²,Île-de-France,Point.P,20%,3,2025-05-10T14:30:00,https://example.com/product/65
+Material 66 - Tile,"39x33cm matte finish, indoor use",45.73,€/liter,Occitanie,Brico Dépôt,10%,1,2025-08-03T14:30:00,https://example.com/product/66
+Material 67 - Glue,"60x47cm glossy finish, indoor use",52.7,€/m²,PACA,Castorama,10%,1,2025-05-30T14:30:00,https://example.com/product/67
+Material 68 - Tile,"58x32cm matte finish, indoor use",18.88,€/liter,Île-de-France,Leroy Merlin,20%,2,2025-06-09T14:30:00,https://example.com/product/68
+Material 69 - Glue,"35x38cm matte finish, indoor use",37.83,€/m²,Occitanie,Point.P,10%,3,2025-06-02T14:30:00,https://example.com/product/69
+Material 70 - Cement,"35x32cm matte finish, indoor use",23.5,€/m²,Grand Est,Castorama,10%,3,2025-05-05T14:30:00,https://example.com/product/70
+Material 71 - Paint,"56x60cm glossy finish, indoor use",20.87,€/liter,Occitanie,Brico Dépôt,20%,3,2025-08-01T14:30:00,https://example.com/product/71
+Material 72 - Paint,"51x39cm matte finish, indoor use",22.1,€/liter,PACA,Point.P,20%,3,2025-06-08T14:30:00,https://example.com/product/72
+Material 73 - Tile,"48x50cm glossy finish, indoor use",13.84,€/liter,PACA,Brico Dépôt,10%,5,2025-07-15T14:30:00,https://example.com/product/73
+Material 74 - Glue,"49x48cm matte finish, indoor use",35.37,€/kg,Île-de-France,Castorama,10%,5,2025-06-23T14:30:00,https://example.com/product/74
+Material 75 - Glue,"37x53cm glossy finish, indoor use",18.01,€/liter,Grand Est,Brico Dépôt,10%,5,2025-07-20T14:30:00,https://example.com/product/75
+Material 76 - Tile,"60x56cm glossy finish, indoor use",35.71,€/m²,Grand Est,Castorama,10%,2,2025-05-08T14:30:00,https://example.com/product/76
+Material 77 - Paint,"32x52cm glossy finish, indoor use",55.07,€/kg,Grand Est,Point.P,10%,5,2025-07-08T14:30:00,https://example.com/product/77
+Material 78 - Paint,"47x52cm matte finish, indoor use",55.08,€/m²,Grand Est,Brico Dépôt,10%,4,2025-05-14T14:30:00,https://example.com/product/78
+Material 79 - Tile,"56x60cm matte finish, indoor use",50.74,€/liter,PACA,Point.P,10%,4,2025-05-18T14:30:00,https://example.com/product/79
+Material 80 - Glue,"34x43cm matte finish, indoor use",24.88,€/kg,Île-de-France,Point.P,20%,2,2025-05-09T14:30:00,https://example.com/product/80
+Material 81 - Paint,"56x55cm matte finish, indoor use",8.85,€/m²,Occitanie,Castorama,10%,1,2025-05-08T14:30:00,https://example.com/product/81
+Material 82 - Paint,"40x58cm matte finish, indoor use",30.47,€/liter,PACA,Castorama,20%,1,2025-07-28T14:30:00,https://example.com/product/82
+Material 83 - Tile,"37x60cm matte finish, indoor use",52.13,€/liter,PACA,Brico Dépôt,20%,4,2025-05-21T14:30:00,https://example.com/product/83
+Material 84 - Paint,"33x59cm glossy finish, indoor use",35.11,€/m²,Île-de-France,Leroy Merlin,20%,5,2025-05-10T14:30:00,https://example.com/product/84
+Material 85 - Tile,"60x57cm matte finish, indoor use",41.73,€/liter,Île-de-France,Castorama,10%,3,2025-06-23T14:30:00,https://example.com/product/85
+Material 86 - Cement,"34x46cm matte finish, indoor use",47.52,€/m²,PACA,Brico Dépôt,10%,5,2025-07-29T14:30:00,https://example.com/product/86
+Material 87 - Tile,"43x45cm glossy finish, indoor use",22.65,€/m²,Occitanie,Brico Dépôt,20%,1,2025-05-24T14:30:00,https://example.com/product/87
+Material 88 - Paint,"39x55cm matte finish, indoor use",16.17,€/m²,PACA,Leroy Merlin,10%,5,2025-05-08T14:30:00,https://example.com/product/88
+Material 89 - Cement,"32x41cm glossy finish, indoor use",5.1,€/liter,PACA,Point.P,10%,4,2025-07-02T14:30:00,https://example.com/product/89
+Material 90 - Cement,"47x40cm matte finish, indoor use",16.14,€/liter,Grand Est,Brico Dépôt,10%,1,2025-05-11T14:30:00,https://example.com/product/90
+Material 91 - Glue,"39x59cm matte finish, indoor use",6.86,€/kg,Île-de-France,Point.P,20%,5,2025-05-09T14:30:00,https://example.com/product/91
+Material 92 - Glue,"49x30cm glossy finish, indoor use",37.77,€/liter,Occitanie,Leroy Merlin,10%,5,2025-06-03T14:30:00,https://example.com/product/92
+Material 93 - Tile,"33x57cm glossy finish, indoor use",56.27,€/kg,Grand Est,Brico Dépôt,10%,4,2025-05-25T14:30:00,https://example.com/product/93
+Material 94 - Glue,"39x55cm matte finish, indoor use",25.92,€/kg,Occitanie,Leroy Merlin,10%,5,2025-07-07T14:30:00,https://example.com/product/94
+Material 95 - Glue,"41x38cm matte finish, indoor use",7.56,€/m²,Grand Est,Leroy Merlin,20%,5,2025-05-31T14:30:00,https://example.com/product/95
+Material 96 - Glue,"30x34cm glossy finish, indoor use",29.7,€/m²,Grand Est,Point.P,10%,2,2025-07-03T14:30:00,https://example.com/product/96
+Material 97 - Glue,"58x36cm matte finish, indoor use",12.68,€/liter,Île-de-France,Point.P,20%,5,2025-06-29T14:30:00,https://example.com/product/97
+Material 98 - Glue,"38x53cm glossy finish, indoor use",6.57,€/m²,PACA,Castorama,20%,2,2025-06-24T14:30:00,https://example.com/product/98
+Material 99 - Glue,"50x54cm matte finish, indoor use",6.6,€/m²,Occitanie,Brico Dépôt,20%,3,2025-06-08T14:30:00,https://example.com/product/99
